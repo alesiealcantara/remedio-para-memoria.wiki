@@ -6,6 +6,6 @@ Google Plus: [https://plus.google.com/collection/AfhIfB](https://plus.google.com
 About.me: [https://about.me/nesi](https://about.me/nesi)<br/>
 Youtube: [https://www.youtube.com/watch?v=SY0zl5FboSw](https://www.youtube.com/watch?v=SY0zl5FboSw)<br/>
 Vimeo: [https://vimeo.com/219034957](https://vimeo.com/219034957)<br/>
-Github: 
-Tumblr: 
-Flickr: 
+Github: [https://github.com/alesiealcantara/remedio-para-memoria/wiki/contatos](https://github.com/alesiealcantara/remedio-para-memoria/wiki/contatos)<br/>
+Tumblr: [https://www.tumblr.com/blog/nesialcantara](https://www.tumblr.com/blog/nesialcantara
+Flickr: [https://www.flickr.com/photos/155073176@N05/34895438335/in/dateposted-public/](https://www.flickr.com/photos/155073176@N05/34895438335/in/dateposted-public/)<br/>
